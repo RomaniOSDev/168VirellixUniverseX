@@ -1,0 +1,6 @@
+framework module Pods_168VirellixUniverseX {
+  umbrella header "Pods-168VirellixUniverseX-umbrella.h"
+
+  export *
+  module * { export * }
+}

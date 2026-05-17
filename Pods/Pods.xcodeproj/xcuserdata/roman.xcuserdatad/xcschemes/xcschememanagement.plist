@@ -4,11 +4,13 @@
 <dict>
 	<key>SchemeUserState</key>
 	<dict>
-		<key>168VirellixUniverseX.xcscheme_^#shared#^_</key>
+		<key>Pods-168VirellixUniverseX.xcscheme</key>
 		<dict>
-			<key>orderHint</key>
-			<integer>0</integer>
+			<key>isShown</key>
+			<false/>
 		</dict>
 	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict/>
 </dict>
 </plist>

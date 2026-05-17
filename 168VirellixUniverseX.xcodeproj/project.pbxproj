@@ -3,33 +3,79 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		3012184C2FBA579E0071B4BB /* privacy_policy.md in Resources */ = {isa = PBXBuildFile; fileRef = 3012183A2FBA579E0071B4BB /* privacy_policy.md */; };
+		3012184D2FBA579E0071B4BB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 301218422FBA579E0071B4BB /* Assets.xcassets */; };
+		3012184F2FBA579E0071B4BB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 301218462FBA579E0071B4BB /* LaunchScreen.storyboard */; };
+		301218502FBA579E0071B4BB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 301218482FBA579E0071B4BB /* Main.storyboard */; };
+		301218512FBA579E0071B4BB /* HarmonyCascadeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218182FBA579E0071B4BB /* HarmonyCascadeView.swift */; };
+		301218522FBA579E0071B4BB /* HarmonyCascadeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218192FBA579E0071B4BB /* HarmonyCascadeViewModel.swift */; };
+		301218532FBA579E0071B4BB /* SymphonicSlideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3012181B2FBA579E0071B4BB /* SymphonicSlideView.swift */; };
+		301218542FBA579E0071B4BB /* SymphonicSlideViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3012181C2FBA579E0071B4BB /* SymphonicSlideViewModel.swift */; };
+		301218552FBA579E0071B4BB /* SymphonyTapsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3012181E2FBA579E0071B4BB /* SymphonyTapsView.swift */; };
+		301218562FBA579E0071B4BB /* SymphonyTapsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3012181F2FBA579E0071B4BB /* SymphonyTapsViewModel.swift */; };
+		301218572FBA579E0071B4BB /* AppLegalLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218222FBA579E0071B4BB /* AppLegalLink.swift */; };
+		301218582FBA579E0071B4BB /* AppNotification.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218232FBA579E0071B4BB /* AppNotification.swift */; };
+		301218592FBA579E0071B4BB /* HapticKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218242FBA579E0071B4BB /* HapticKit.swift */; };
+		3012185A2FBA579E0071B4BB /* ProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218252FBA579E0071B4BB /* ProgressStore.swift */; };
+		3012185B2FBA579E0071B4BB /* StarTier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218262FBA579E0071B4BB /* StarTier.swift */; };
+		3012185C2FBA579E0071B4BB /* AppCells.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218282FBA579E0071B4BB /* AppCells.swift */; };
+		3012185D2FBA579E0071B4BB /* AppChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218292FBA579E0071B4BB /* AppChrome.swift */; };
+		3012185E2FBA579E0071B4BB /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3012182B2FBA579E0071B4BB /* AchievementsView.swift */; };
+		3012185F2FBA579E0071B4BB /* ActivityLevelsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3012182D2FBA579E0071B4BB /* ActivityLevelsView.swift */; };
+		301218602FBA579E0071B4BB /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3012182F2FBA579E0071B4BB /* HomeView.swift */; };
+		301218612FBA579E0071B4BB /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218312FBA579E0071B4BB /* MainTabView.swift */; };
+		301218622FBA579E0071B4BB /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218332FBA579E0071B4BB /* OnboardingView.swift */; };
+		301218632FBA579E0071B4BB /* PlayTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218352FBA579E0071B4BB /* PlayTabView.swift */; };
+		301218642FBA579E0071B4BB /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218372FBA579E0071B4BB /* SettingsView.swift */; };
+		301218652FBA579E0071B4BB /* GameFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3012183C2FBA579E0071B4BB /* GameFeedback.swift */; };
+		301218662FBA579E0071B4BB /* GameResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3012183E2FBA579E0071B4BB /* GameResultView.swift */; };
+		301218672FBA579E0071B4BB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218412FBA579E0071B4BB /* AppDelegate.swift */; };
+		301218682FBA579E0071B4BB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218432FBA579E0071B4BB /* ContentView.swift */; };
+		301218692FBA579E0071B4BB /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301218492FBA579E0071B4BB /* SceneDelegate.swift */; };
+		3012186A2FBA579E0071B4BB /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3012184A2FBA579E0071B4BB /* ViewController.swift */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		301216572FB792340071B4BB /* 168VirellixUniverseX.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 168VirellixUniverseX.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		301218182FBA579E0071B4BB /* HarmonyCascadeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HarmonyCascadeView.swift; sourceTree = "<group>"; };
+		301218192FBA579E0071B4BB /* HarmonyCascadeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HarmonyCascadeViewModel.swift; sourceTree = "<group>"; };
+		3012181B2FBA579E0071B4BB /* SymphonicSlideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymphonicSlideView.swift; sourceTree = "<group>"; };
+		3012181C2FBA579E0071B4BB /* SymphonicSlideViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymphonicSlideViewModel.swift; sourceTree = "<group>"; };
+		3012181E2FBA579E0071B4BB /* SymphonyTapsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymphonyTapsView.swift; sourceTree = "<group>"; };
+		3012181F2FBA579E0071B4BB /* SymphonyTapsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymphonyTapsViewModel.swift; sourceTree = "<group>"; };
+		301218222FBA579E0071B4BB /* AppLegalLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLegalLink.swift; sourceTree = "<group>"; };
+		301218232FBA579E0071B4BB /* AppNotification.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppNotification.swift; sourceTree = "<group>"; };
+		301218242FBA579E0071B4BB /* HapticKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticKit.swift; sourceTree = "<group>"; };
+		301218252FBA579E0071B4BB /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStore.swift; sourceTree = "<group>"; };
+		301218262FBA579E0071B4BB /* StarTier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarTier.swift; sourceTree = "<group>"; };
+		301218282FBA579E0071B4BB /* AppCells.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCells.swift; sourceTree = "<group>"; };
+		301218292FBA579E0071B4BB /* AppChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppChrome.swift; sourceTree = "<group>"; };
+		3012182B2FBA579E0071B4BB /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		3012182D2FBA579E0071B4BB /* ActivityLevelsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityLevelsView.swift; sourceTree = "<group>"; };
+		3012182F2FBA579E0071B4BB /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		301218312FBA579E0071B4BB /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		301218332FBA579E0071B4BB /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		301218352FBA579E0071B4BB /* PlayTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayTabView.swift; sourceTree = "<group>"; };
+		301218372FBA579E0071B4BB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3012183A2FBA579E0071B4BB /* privacy_policy.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = privacy_policy.md; sourceTree = "<group>"; };
+		3012183C2FBA579E0071B4BB /* GameFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameFeedback.swift; sourceTree = "<group>"; };
+		3012183E2FBA579E0071B4BB /* GameResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameResultView.swift; sourceTree = "<group>"; };
+		301218412FBA579E0071B4BB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		301218422FBA579E0071B4BB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		301218432FBA579E0071B4BB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		301218442FBA579E0071B4BB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		301218452FBA579E0071B4BB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		301218472FBA579E0071B4BB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		301218492FBA579E0071B4BB /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		3012184A2FBA579E0071B4BB /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		646C80B8D09EC56BF4ACBAF8 /* Pods-168VirellixUniverseX.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-168VirellixUniverseX.debug.xcconfig"; path = "Target Support Files/Pods-168VirellixUniverseX/Pods-168VirellixUniverseX.debug.xcconfig"; sourceTree = "<group>"; };
+		DB860C718D53E8493396D051 /* Pods_168VirellixUniverseX.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_168VirellixUniverseX.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F893B3F981D5A191C4794AB3 /* Pods-168VirellixUniverseX.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-168VirellixUniverseX.release.xcconfig"; path = "Target Support Files/Pods-168VirellixUniverseX/Pods-168VirellixUniverseX.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		301216692FB792360071B4BB /* Exceptions for "168VirellixUniverseX" folder in "168VirellixUniverseX" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 301216562FB792340071B4BB /* 168VirellixUniverseX */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		301216592FB792340071B4BB /* 168VirellixUniverseX */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				301216692FB792360071B4BB /* Exceptions for "168VirellixUniverseX" folder in "168VirellixUniverseX" target */,
-			);
-			path = 168VirellixUniverseX;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		301216542FB792340071B4BB /* Frameworks */ = {
@@ -42,11 +88,22 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		230AA15661326B3B36D806E3 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				646C80B8D09EC56BF4ACBAF8 /* Pods-168VirellixUniverseX.debug.xcconfig */,
+				F893B3F981D5A191C4794AB3 /* Pods-168VirellixUniverseX.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		3012164E2FB792340071B4BB = {
 			isa = PBXGroup;
 			children = (
-				301216592FB792340071B4BB /* 168VirellixUniverseX */,
+				3012184B2FBA579E0071B4BB /* 168VirellixUniverseX */,
 				301216582FB792340071B4BB /* Products */,
+				230AA15661326B3B36D806E3 /* Pods */,
+				BDC5CF18231C36CE60E8955A /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +115,196 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		3012181A2FBA579E0071B4BB /* HarmonyCascade */ = {
+			isa = PBXGroup;
+			children = (
+				301218182FBA579E0071B4BB /* HarmonyCascadeView.swift */,
+				301218192FBA579E0071B4BB /* HarmonyCascadeViewModel.swift */,
+			);
+			path = HarmonyCascade;
+			sourceTree = "<group>";
+		};
+		3012181D2FBA579E0071B4BB /* SymphonicSlide */ = {
+			isa = PBXGroup;
+			children = (
+				3012181B2FBA579E0071B4BB /* SymphonicSlideView.swift */,
+				3012181C2FBA579E0071B4BB /* SymphonicSlideViewModel.swift */,
+			);
+			path = SymphonicSlide;
+			sourceTree = "<group>";
+		};
+		301218202FBA579E0071B4BB /* SymphonyTaps */ = {
+			isa = PBXGroup;
+			children = (
+				3012181E2FBA579E0071B4BB /* SymphonyTapsView.swift */,
+				3012181F2FBA579E0071B4BB /* SymphonyTapsViewModel.swift */,
+			);
+			path = SymphonyTaps;
+			sourceTree = "<group>";
+		};
+		301218212FBA579E0071B4BB /* Activities */ = {
+			isa = PBXGroup;
+			children = (
+				3012181A2FBA579E0071B4BB /* HarmonyCascade */,
+				3012181D2FBA579E0071B4BB /* SymphonicSlide */,
+				301218202FBA579E0071B4BB /* SymphonyTaps */,
+			);
+			path = Activities;
+			sourceTree = "<group>";
+		};
+		301218272FBA579E0071B4BB /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				301218222FBA579E0071B4BB /* AppLegalLink.swift */,
+				301218232FBA579E0071B4BB /* AppNotification.swift */,
+				301218242FBA579E0071B4BB /* HapticKit.swift */,
+				301218252FBA579E0071B4BB /* ProgressStore.swift */,
+				301218262FBA579E0071B4BB /* StarTier.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		3012182A2FBA579E0071B4BB /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				301218282FBA579E0071B4BB /* AppCells.swift */,
+				301218292FBA579E0071B4BB /* AppChrome.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		3012182C2FBA579E0071B4BB /* Achievements */ = {
+			isa = PBXGroup;
+			children = (
+				3012182B2FBA579E0071B4BB /* AchievementsView.swift */,
+			);
+			path = Achievements;
+			sourceTree = "<group>";
+		};
+		3012182E2FBA579E0071B4BB /* ActivitySelection */ = {
+			isa = PBXGroup;
+			children = (
+				3012182D2FBA579E0071B4BB /* ActivityLevelsView.swift */,
+			);
+			path = ActivitySelection;
+			sourceTree = "<group>";
+		};
+		301218302FBA579E0071B4BB /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				3012182F2FBA579E0071B4BB /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		301218322FBA579E0071B4BB /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				301218312FBA579E0071B4BB /* MainTabView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		301218342FBA579E0071B4BB /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				301218332FBA579E0071B4BB /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		301218362FBA579E0071B4BB /* Play */ = {
+			isa = PBXGroup;
+			children = (
+				301218352FBA579E0071B4BB /* PlayTabView.swift */,
+			);
+			path = Play;
+			sourceTree = "<group>";
+		};
+		301218382FBA579E0071B4BB /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				301218372FBA579E0071B4BB /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		301218392FBA579E0071B4BB /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				3012182C2FBA579E0071B4BB /* Achievements */,
+				3012182E2FBA579E0071B4BB /* ActivitySelection */,
+				301218302FBA579E0071B4BB /* Home */,
+				301218322FBA579E0071B4BB /* Main */,
+				301218342FBA579E0071B4BB /* Onboarding */,
+				301218362FBA579E0071B4BB /* Play */,
+				301218382FBA579E0071B4BB /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		3012183B2FBA579E0071B4BB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3012183A2FBA579E0071B4BB /* privacy_policy.md */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		3012183D2FBA579E0071B4BB /* Effects */ = {
+			isa = PBXGroup;
+			children = (
+				3012183C2FBA579E0071B4BB /* GameFeedback.swift */,
+			);
+			path = Effects;
+			sourceTree = "<group>";
+		};
+		3012183F2FBA579E0071B4BB /* Result */ = {
+			isa = PBXGroup;
+			children = (
+				3012183E2FBA579E0071B4BB /* GameResultView.swift */,
+			);
+			path = Result;
+			sourceTree = "<group>";
+		};
+		301218402FBA579E0071B4BB /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				3012183D2FBA579E0071B4BB /* Effects */,
+				3012183F2FBA579E0071B4BB /* Result */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		3012184B2FBA579E0071B4BB /* 168VirellixUniverseX */ = {
+			isa = PBXGroup;
+			children = (
+				301218212FBA579E0071B4BB /* Activities */,
+				301218272FBA579E0071B4BB /* Core */,
+				3012182A2FBA579E0071B4BB /* Design */,
+				301218392FBA579E0071B4BB /* Features */,
+				3012183B2FBA579E0071B4BB /* Resources */,
+				301218402FBA579E0071B4BB /* Shared */,
+				301218412FBA579E0071B4BB /* AppDelegate.swift */,
+				301218422FBA579E0071B4BB /* Assets.xcassets */,
+				301218432FBA579E0071B4BB /* ContentView.swift */,
+				301218442FBA579E0071B4BB /* Info.plist */,
+				301218462FBA579E0071B4BB /* LaunchScreen.storyboard */,
+				301218482FBA579E0071B4BB /* Main.storyboard */,
+				301218492FBA579E0071B4BB /* SceneDelegate.swift */,
+				3012184A2FBA579E0071B4BB /* ViewController.swift */,
+			);
+			path = 168VirellixUniverseX;
+			sourceTree = "<group>";
+		};
+		BDC5CF18231C36CE60E8955A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DB860C718D53E8493396D051 /* Pods_168VirellixUniverseX.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +312,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 3012166A2FB792360071B4BB /* Build configuration list for PBXNativeTarget "168VirellixUniverseX" */;
 			buildPhases = (
+				3683A61E518DBA0F3419A8B1 /* [CP] Check Pods Manifest.lock */,
 				301216532FB792340071B4BB /* Sources */,
 				301216542FB792340071B4BB /* Frameworks */,
 				301216552FB792340071B4BB /* Resources */,
@@ -73,12 +321,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				301216592FB792340071B4BB /* 168VirellixUniverseX */,
-			);
 			name = 168VirellixUniverseX;
-			packageProductDependencies = (
-			);
 			productName = 168VirellixUniverseX;
 			productReference = 301216572FB792340071B4BB /* 168VirellixUniverseX.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +342,7 @@
 				};
 			};
 			buildConfigurationList = 301216522FB792340071B4BB /* Build configuration list for PBXProject "168VirellixUniverseX" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +350,6 @@
 				Base,
 			);
 			mainGroup = 3012164E2FB792340071B4BB;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 301216582FB792340071B4BB /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +364,99 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3012184C2FBA579E0071B4BB /* privacy_policy.md in Resources */,
+				3012184D2FBA579E0071B4BB /* Assets.xcassets in Resources */,
+				3012184F2FBA579E0071B4BB /* LaunchScreen.storyboard in Resources */,
+				301218502FBA579E0071B4BB /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3683A61E518DBA0F3419A8B1 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-168VirellixUniverseX-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		301216532FB792340071B4BB /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				301218512FBA579E0071B4BB /* HarmonyCascadeView.swift in Sources */,
+				301218522FBA579E0071B4BB /* HarmonyCascadeViewModel.swift in Sources */,
+				301218532FBA579E0071B4BB /* SymphonicSlideView.swift in Sources */,
+				301218542FBA579E0071B4BB /* SymphonicSlideViewModel.swift in Sources */,
+				301218552FBA579E0071B4BB /* SymphonyTapsView.swift in Sources */,
+				301218562FBA579E0071B4BB /* SymphonyTapsViewModel.swift in Sources */,
+				301218572FBA579E0071B4BB /* AppLegalLink.swift in Sources */,
+				301218582FBA579E0071B4BB /* AppNotification.swift in Sources */,
+				301218592FBA579E0071B4BB /* HapticKit.swift in Sources */,
+				3012185A2FBA579E0071B4BB /* ProgressStore.swift in Sources */,
+				3012185B2FBA579E0071B4BB /* StarTier.swift in Sources */,
+				3012185C2FBA579E0071B4BB /* AppCells.swift in Sources */,
+				3012185D2FBA579E0071B4BB /* AppChrome.swift in Sources */,
+				3012185E2FBA579E0071B4BB /* AchievementsView.swift in Sources */,
+				3012185F2FBA579E0071B4BB /* ActivityLevelsView.swift in Sources */,
+				301218602FBA579E0071B4BB /* HomeView.swift in Sources */,
+				301218612FBA579E0071B4BB /* MainTabView.swift in Sources */,
+				301218622FBA579E0071B4BB /* OnboardingView.swift in Sources */,
+				301218632FBA579E0071B4BB /* PlayTabView.swift in Sources */,
+				301218642FBA579E0071B4BB /* SettingsView.swift in Sources */,
+				301218652FBA579E0071B4BB /* GameFeedback.swift in Sources */,
+				301218662FBA579E0071B4BB /* GameResultView.swift in Sources */,
+				301218672FBA579E0071B4BB /* AppDelegate.swift in Sources */,
+				301218682FBA579E0071B4BB /* ContentView.swift in Sources */,
+				301218692FBA579E0071B4BB /* SceneDelegate.swift in Sources */,
+				3012186A2FBA579E0071B4BB /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		301218462FBA579E0071B4BB /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				301218452FBA579E0071B4BB /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		301218482FBA579E0071B4BB /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				301218472FBA579E0071B4BB /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		3012166B2FB792360071B4BB /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 646C80B8D09EC56BF4ACBAF8 /* Pods-168VirellixUniverseX.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +464,40 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 168VirellixUniverseX/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Virellix UniverseX";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music-games";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-68VirellixUniverseX";
+				PRODUCT_BUNDLE_IDENTIFIER = com.mat.v1r3ll1x6n1v3rs3f;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		3012166C2FB792360071B4BB /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F893B3F981D5A191C4794AB3 /* Pods-168VirellixUniverseX.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +505,34 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 168VirellixUniverseX/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Virellix UniverseX";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music-games";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-68VirellixUniverseX";
+				PRODUCT_BUNDLE_IDENTIFIER = com.mat.v1r3ll1x6n1v3rs3f;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
